@@ -21,22 +21,22 @@ const iqbaal = {
   <img src="https://skillicons.dev/icons?i=ts,js,php,html,css" alt="TypeScript, JavaScript, PHP, HTML, CSS" />
 </p>
 
-<h3 align="center">Frameworks</h3>
+<h3 align="center">Frameworks &amp; Runtime</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,laravel" alt="React, Next.js, Laravel" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,laravel" alt="React, Next.js, Node.js, Express, Laravel" />
 </p>
 
 <h3 align="center">Database</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL, MySQL" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase" alt="PostgreSQL, MySQL, Supabase" />
 </p>
 
 <h3 align="center">Tools</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman" alt="Git, GitHub, VS Code, Vercel, Postman" />
 </p>
 
 ## 🚀 Yang Pernah Saya Kerjakan
