@@ -46,7 +46,7 @@ const iqbaal = {
 ## 📊 Aktivitas
 
 <p align="center">
-  <img src="./assets/contribution-graph.svg" width="100%" alt="Grafik garis kontribusi 31 hari terakhir" />
+  <img src="./assets/contribution-graph.svg?v=2" width="100%" alt="Grafik garis kontribusi 31 hari terakhir" />
 </p>
 
 <p align="center">
