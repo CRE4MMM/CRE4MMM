@@ -46,10 +46,6 @@ const iqbaal = {
 ## 📊 Aktivitas
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/39d353/CRE4MMM" width="100%" alt="Grafik kontribusi GitHub CRE4MMM" />
-</p>
-
-<p align="center">
   <img src="./assets/contribution-graph.svg" width="100%" alt="Grafik garis kontribusi 31 hari terakhir" />
 </p>
 
