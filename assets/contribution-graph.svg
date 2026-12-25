@@ -4,15 +4,15 @@
 <line x1="65" y1="250" x2="865" y2="250" stroke="#342b40"/>
 <text x="52" y="254" font-size="12" fill="#a89bb8" text-anchor="end">0</text>
 <line x1="65" y1="214" x2="865" y2="214" stroke="#342b40"/>
-<text x="52" y="218" font-size="12" fill="#a89bb8" text-anchor="end">4</text>
+<text x="52" y="218" font-size="12" fill="#a89bb8" text-anchor="end">5</text>
 <line x1="65" y1="178" x2="865" y2="178" stroke="#342b40"/>
-<text x="52" y="182" font-size="12" fill="#a89bb8" text-anchor="end">8</text>
+<text x="52" y="182" font-size="12" fill="#a89bb8" text-anchor="end">10</text>
 <line x1="65" y1="142" x2="865" y2="142" stroke="#342b40"/>
-<text x="52" y="146" font-size="12" fill="#a89bb8" text-anchor="end">12</text>
+<text x="52" y="146" font-size="12" fill="#a89bb8" text-anchor="end">15</text>
 <line x1="65" y1="106" x2="865" y2="106" stroke="#342b40"/>
-<text x="52" y="110" font-size="12" fill="#a89bb8" text-anchor="end">16</text>
+<text x="52" y="110" font-size="12" fill="#a89bb8" text-anchor="end">20</text>
 <line x1="65" y1="70" x2="865" y2="70" stroke="#342b40"/>
-<text x="52" y="74" font-size="12" fill="#a89bb8" text-anchor="end">20</text>
+<text x="52" y="74" font-size="12" fill="#a89bb8" text-anchor="end">25</text>
 <line x1="65.0" y1="70" x2="65.0" y2="250" stroke="#2a2234"/>
 <text x="65.0" y="270" font-size="11" fill="#a89bb8" text-anchor="middle">25</text>
 <line x1="91.7" y1="70" x2="91.7" y2="250" stroke="#2a2234"/>
@@ -76,15 +76,15 @@
 <line x1="865.0" y1="70" x2="865.0" y2="250" stroke="#2a2234"/>
 <text x="865.0" y="270" font-size="11" fill="#a89bb8" text-anchor="middle">25</text>
 <style>@keyframes draw{0%{stroke-dashoffset:1}60%,100%{stroke-dashoffset:0}}.line{stroke-dasharray:1;animation:draw 6s linear infinite}@keyframes p0{0%,0.0%{opacity:0}2.0%,100%{opacity:1}}@keyframes p1{0%,2.0%{opacity:0}4.0%,100%{opacity:1}}@keyframes p2{0%,4.0%{opacity:0}6.0%,100%{opacity:1}}@keyframes p3{0%,6.0%{opacity:0}8.0%,100%{opacity:1}}@keyframes p4{0%,8.0%{opacity:0}10.0%,100%{opacity:1}}@keyframes p5{0%,10.0%{opacity:0}12.0%,100%{opacity:1}}@keyframes p6{0%,12.0%{opacity:0}14.0%,100%{opacity:1}}@keyframes p7{0%,14.0%{opacity:0}16.0%,100%{opacity:1}}@keyframes p8{0%,16.0%{opacity:0}18.0%,100%{opacity:1}}@keyframes p9{0%,18.0%{opacity:0}20.0%,100%{opacity:1}}@keyframes p10{0%,20.0%{opacity:0}22.0%,100%{opacity:1}}@keyframes p11{0%,22.0%{opacity:0}24.0%,100%{opacity:1}}@keyframes p12{0%,24.0%{opacity:0}26.0%,100%{opacity:1}}@keyframes p13{0%,26.0%{opacity:0}28.0%,100%{opacity:1}}@keyframes p14{0%,28.0%{opacity:0}30.0%,100%{opacity:1}}@keyframes p15{0%,30.0%{opacity:0}32.0%,100%{opacity:1}}@keyframes p16{0%,32.0%{opacity:0}34.0%,100%{opacity:1}}@keyframes p17{0%,34.0%{opacity:0}36.0%,100%{opacity:1}}@keyframes p18{0%,36.0%{opacity:0}38.0%,100%{opacity:1}}@keyframes p19{0%,38.0%{opacity:0}40.0%,100%{opacity:1}}@keyframes p20{0%,40.0%{opacity:0}42.0%,100%{opacity:1}}@keyframes p21{0%,42.0%{opacity:0}44.0%,100%{opacity:1}}@keyframes p22{0%,44.0%{opacity:0}46.0%,100%{opacity:1}}@keyframes p23{0%,46.0%{opacity:0}48.0%,100%{opacity:1}}@keyframes p24{0%,48.0%{opacity:0}50.0%,100%{opacity:1}}@keyframes p25{0%,50.0%{opacity:0}52.0%,100%{opacity:1}}@keyframes p26{0%,52.0%{opacity:0}54.0%,100%{opacity:1}}@keyframes p27{0%,54.0%{opacity:0}56.0%,100%{opacity:1}}@keyframes p28{0%,56.0%{opacity:0}58.0%,100%{opacity:1}}@keyframes p29{0%,58.0%{opacity:0}60.0%,100%{opacity:1}}@keyframes p30{0%,60.0%{opacity:0}62.0%,100%{opacity:1}}</style>
-<path class="line" pathLength="1" d="M65.0,250.0 C78.3,250.0 78.3,250.0 91.7,250.0 C105.0,250.0 105.0,250.0 118.3,250.0 C131.7,250.0 131.7,250.0 145.0,250.0 C158.3,250.0 158.3,232.0 171.7,232.0 C185.0,232.0 185.0,232.0 198.3,232.0 C211.7,232.0 211.7,232.0 225.0,232.0 C238.3,232.0 238.3,232.0 251.7,232.0 C265.0,232.0 265.0,250.0 278.3,250.0 C291.7,250.0 291.7,250.0 305.0,250.0 C318.3,250.0 318.3,250.0 331.7,250.0 C345.0,250.0 345.0,250.0 358.3,250.0 C371.7,250.0 371.7,250.0 385.0,250.0 C398.3,250.0 398.3,250.0 411.7,250.0 C425.0,250.0 425.0,250.0 438.3,250.0 C451.7,250.0 451.7,250.0 465.0,250.0 C478.3,250.0 478.3,250.0 491.7,250.0 C505.0,250.0 505.0,250.0 518.3,250.0 C531.7,250.0 531.7,250.0 545.0,250.0 C558.3,250.0 558.3,232.0 571.7,232.0 C585.0,232.0 585.0,232.0 598.3,232.0 C611.7,232.0 611.7,250.0 625.0,250.0 C638.3,250.0 638.3,250.0 651.7,250.0 C665.0,250.0 665.0,151.0 678.3,151.0 C691.7,151.0 691.7,250.0 705.0,250.0 C718.3,250.0 718.3,241.0 731.7,241.0 C745.0,241.0 745.0,133.0 758.3,133.0 C771.7,133.0 771.7,223.0 785.0,223.0 C798.3,223.0 798.3,250.0 811.7,250.0 C825.0,250.0 825.0,196.0 838.3,196.0 C851.7,196.0 851.7,97.0 865.0,97.0" fill="none" stroke="#39d353" stroke-width="3"/>
+<path class="line" pathLength="1" d="M65.0,250.0 C78.3,250.0 78.3,250.0 91.7,250.0 C105.0,250.0 105.0,250.0 118.3,250.0 C131.7,250.0 131.7,250.0 145.0,250.0 C158.3,250.0 158.3,235.6 171.7,235.6 C185.0,235.6 185.0,235.6 198.3,235.6 C211.7,235.6 211.7,235.6 225.0,235.6 C238.3,235.6 238.3,235.6 251.7,235.6 C265.0,235.6 265.0,250.0 278.3,250.0 C291.7,250.0 291.7,250.0 305.0,250.0 C318.3,250.0 318.3,250.0 331.7,250.0 C345.0,250.0 345.0,250.0 358.3,250.0 C371.7,250.0 371.7,250.0 385.0,250.0 C398.3,250.0 398.3,250.0 411.7,250.0 C425.0,250.0 425.0,250.0 438.3,250.0 C451.7,250.0 451.7,250.0 465.0,250.0 C478.3,250.0 478.3,250.0 491.7,250.0 C505.0,250.0 505.0,250.0 518.3,250.0 C531.7,250.0 531.7,250.0 545.0,250.0 C558.3,250.0 558.3,235.6 571.7,235.6 C585.0,235.6 585.0,235.6 598.3,235.6 C611.7,235.6 611.7,250.0 625.0,250.0 C638.3,250.0 638.3,250.0 651.7,250.0 C665.0,250.0 665.0,170.8 678.3,170.8 C691.7,170.8 691.7,250.0 705.0,250.0 C718.3,250.0 718.3,242.8 731.7,242.8 C745.0,242.8 745.0,156.4 758.3,156.4 C771.7,156.4 771.7,228.4 785.0,228.4 C798.3,228.4 798.3,250.0 811.7,250.0 C825.0,250.0 825.0,206.8 838.3,206.8 C851.7,206.8 851.7,91.6 865.0,91.6" fill="none" stroke="#39d353" stroke-width="3"/>
 <circle cx="65.0" cy="250.0" r="4" fill="#fff3e0" style="animation:p0 6s linear infinite"/>
 <circle cx="91.7" cy="250.0" r="4" fill="#fff3e0" style="animation:p1 6s linear infinite"/>
 <circle cx="118.3" cy="250.0" r="4" fill="#fff3e0" style="animation:p2 6s linear infinite"/>
 <circle cx="145.0" cy="250.0" r="4" fill="#fff3e0" style="animation:p3 6s linear infinite"/>
-<circle cx="171.7" cy="232.0" r="4" fill="#fff3e0" style="animation:p4 6s linear infinite"/>
-<circle cx="198.3" cy="232.0" r="4" fill="#fff3e0" style="animation:p5 6s linear infinite"/>
-<circle cx="225.0" cy="232.0" r="4" fill="#fff3e0" style="animation:p6 6s linear infinite"/>
-<circle cx="251.7" cy="232.0" r="4" fill="#fff3e0" style="animation:p7 6s linear infinite"/>
+<circle cx="171.7" cy="235.6" r="4" fill="#fff3e0" style="animation:p4 6s linear infinite"/>
+<circle cx="198.3" cy="235.6" r="4" fill="#fff3e0" style="animation:p5 6s linear infinite"/>
+<circle cx="225.0" cy="235.6" r="4" fill="#fff3e0" style="animation:p6 6s linear infinite"/>
+<circle cx="251.7" cy="235.6" r="4" fill="#fff3e0" style="animation:p7 6s linear infinite"/>
 <circle cx="278.3" cy="250.0" r="4" fill="#fff3e0" style="animation:p8 6s linear infinite"/>
 <circle cx="305.0" cy="250.0" r="4" fill="#fff3e0" style="animation:p9 6s linear infinite"/>
 <circle cx="331.7" cy="250.0" r="4" fill="#fff3e0" style="animation:p10 6s linear infinite"/>
@@ -96,17 +96,17 @@
 <circle cx="491.7" cy="250.0" r="4" fill="#fff3e0" style="animation:p16 6s linear infinite"/>
 <circle cx="518.3" cy="250.0" r="4" fill="#fff3e0" style="animation:p17 6s linear infinite"/>
 <circle cx="545.0" cy="250.0" r="4" fill="#fff3e0" style="animation:p18 6s linear infinite"/>
-<circle cx="571.7" cy="232.0" r="4" fill="#fff3e0" style="animation:p19 6s linear infinite"/>
-<circle cx="598.3" cy="232.0" r="4" fill="#fff3e0" style="animation:p20 6s linear infinite"/>
+<circle cx="571.7" cy="235.6" r="4" fill="#fff3e0" style="animation:p19 6s linear infinite"/>
+<circle cx="598.3" cy="235.6" r="4" fill="#fff3e0" style="animation:p20 6s linear infinite"/>
 <circle cx="625.0" cy="250.0" r="4" fill="#fff3e0" style="animation:p21 6s linear infinite"/>
 <circle cx="651.7" cy="250.0" r="4" fill="#fff3e0" style="animation:p22 6s linear infinite"/>
-<circle cx="678.3" cy="151.0" r="4" fill="#fff3e0" style="animation:p23 6s linear infinite"/>
+<circle cx="678.3" cy="170.8" r="4" fill="#fff3e0" style="animation:p23 6s linear infinite"/>
 <circle cx="705.0" cy="250.0" r="4" fill="#fff3e0" style="animation:p24 6s linear infinite"/>
-<circle cx="731.7" cy="241.0" r="4" fill="#fff3e0" style="animation:p25 6s linear infinite"/>
-<circle cx="758.3" cy="133.0" r="4" fill="#fff3e0" style="animation:p26 6s linear infinite"/>
-<circle cx="785.0" cy="223.0" r="4" fill="#fff3e0" style="animation:p27 6s linear infinite"/>
+<circle cx="731.7" cy="242.8" r="4" fill="#fff3e0" style="animation:p25 6s linear infinite"/>
+<circle cx="758.3" cy="156.4" r="4" fill="#fff3e0" style="animation:p26 6s linear infinite"/>
+<circle cx="785.0" cy="228.4" r="4" fill="#fff3e0" style="animation:p27 6s linear infinite"/>
 <circle cx="811.7" cy="250.0" r="4" fill="#fff3e0" style="animation:p28 6s linear infinite"/>
-<circle cx="838.3" cy="196.0" r="4" fill="#fff3e0" style="animation:p29 6s linear infinite"/>
-<circle cx="865.0" cy="97.0" r="4" fill="#fff3e0" style="animation:p30 6s linear infinite"/>
+<circle cx="838.3" cy="206.8" r="4" fill="#fff3e0" style="animation:p29 6s linear infinite"/>
+<circle cx="865.0" cy="91.6" r="4" fill="#fff3e0" style="animation:p30 6s linear infinite"/>
 <text x="450" y="296" font-size="12" fill="#a89bb8" text-anchor="middle">Tanggal</text>
 </svg>
