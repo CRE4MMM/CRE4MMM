@@ -48,16 +48,20 @@ def render(days):
     for (x, _), d in zip(pts, days):
         s.append(f'<line x1="{x:.1f}" y1="70" x2="{x:.1f}" y2="250" stroke="#2a2234"/>')
         s.append(f'<text x="{x:.1f}" y="270" font-size="11" fill="#a89bb8" text-anchor="middle">{int(d["date"][-2:])}</text>')
-    # Animasi: garis dan titik muncul dari kiri ke kanan, lalu berulang
-    s.append(
-        '<clipPath id="reveal"><rect x="55" y="55" width="820" height="210">'
-        '<animate attributeName="width" values="0;820;820" keyTimes="0;0.6;1" '
-        'dur="6s" repeatCount="indefinite"/></rect></clipPath>'
-    )
-    s.append('<g clip-path="url(#reveal)">')
-    s.append(f'<path d="{smooth(pts)}" fill="none" stroke="#39d353" stroke-width="3"/>')
-    s += [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="#fff3e0"/>' for x, y in pts]
-    s.append("</g>")
+    # Animasi CSS: garis digambar dari kiri ke kanan, titik menyusul, lalu berulang
+    css = [
+        "@keyframes draw{0%{stroke-dashoffset:1}60%,100%{stroke-dashoffset:0}}",
+        ".line{stroke-dasharray:1;animation:draw 6s linear infinite}",
+    ]
+    dots = []
+    for i, (x, y) in enumerate(pts):
+        # posisi titik di sepanjang waktu animasi garis (0% sampai 60%)
+        at = (x - 65) / 800 * 60
+        css.append(f"@keyframes p{i}{{0%,{at:.1f}%{{opacity:0}}{at + 2:.1f}%,100%{{opacity:1}}}}")
+        dots.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="#fff3e0" style="animation:p{i} 6s linear infinite"/>')
+    s.append("<style>" + "".join(css) + "</style>")
+    s.append(f'<path class="line" pathLength="1" d="{smooth(pts)}" fill="none" stroke="#39d353" stroke-width="3"/>')
+    s += dots
     s.append('<text x="450" y="296" font-size="12" fill="#a89bb8" text-anchor="middle">Tanggal</text>')
     s.append("</svg>")
     return "\n".join(s)
